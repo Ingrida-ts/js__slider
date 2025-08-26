@@ -1,0 +1,36 @@
+.slider {
+  position: relative;
+  width: 750px;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+button.prev,
+button.next {
+  position: absolute;
+  display: flex;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button.prev {
+  left: 28px;
+}
+button.prev > img {
+  transform: scaleX(-1);
+}
+
+button.next {
+  right: 28px;
+}
